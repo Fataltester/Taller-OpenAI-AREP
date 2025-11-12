@@ -10,6 +10,8 @@ Para el funcionamiento correcto del laboratorio se necesita tener instalado
 - Python
 - Jupyter
 - Git
+### Pruebas
 
+Para probar cada guía ejecute el archivo con python
 ### Autor
 Juan David Martínez
